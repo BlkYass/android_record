@@ -1,0 +1,13 @@
+{
+  "name": "mobile-recorder-test",
+  "version": "1.0.0",
+  "description": "Test app for mobile screen/camera/mic recording",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build needed'"
+  },
+  "keywords": ["screen-recording", "mobile", "camera", "microphone"],
+  "author": "",
+  "license": "MIT"
+}
